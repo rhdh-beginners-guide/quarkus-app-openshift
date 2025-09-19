@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: quarkus-app-openshift
+  title: quarkus-app-openshift
+  annotations:
+    github.com/project-slug: rhdh-beginners-guide/quarkus-app-openshift
+    backstage.io/kubernetes-id: quarkus-app-openshift
+    argocd/app-name: quarkus-app-openshift-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
